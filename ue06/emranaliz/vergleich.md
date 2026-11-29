@@ -21,11 +21,8 @@ ist ein Akteur
 ich habe eine gerichteten assoziation von den jeweiligen benachrichtigungen zu den akteuren gemacht, damit man erkennt das die benachrichtigung an einen akteur geht und nicht in beide richtungen. Man erkennt auch, dass die person gemeint ist in der benachrichtigung. außerdem habe ich geändert, dass die gerichtete assoziation von anmeldung prüfen zum anmeldedienst jetzt eine binäre assoziation ist, weil der anmeldedienst beim fall der falschen anmeldung auch eine nachricht zurück senden soll, dass die anmeldung schiefgelaufen ist. 
 
 ## Aufgabe 2 — Aktivitätsdiagramm
-
-<!-- Schritt 4: Was stimmte am Diagramm des Agenten nicht, und was haben
-     Sie verbessert? -->
-
-- …
+in meinem diagramm hab ich 'wählt aus + anliegen' zum zeitfenster in einem geschrieben, während der Agent beide einzeln macht. die bestätigung mit ical datei ist ebenfalls beim agenten im Terminplaner und nicht bei dem Studenten wie bei mir eingetragen. 
+jede verzweigung wird zusammengeführt, der Rückweg „ist inzwischen vergeben“ führt an die richtige Stelle, zugleich ist als gabelung mit verzweigung gekennzeichnet
 
 **Die Änderung um die Warteliste:** …
 
