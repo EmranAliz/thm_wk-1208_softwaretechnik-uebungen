@@ -1,0 +1,44 @@
+@startuml
+title Use-Case-Diagramm — Terminplaner für die THM (Beschreibung 1)
+
+left to right direction
+
+actor "Lehrperson" as Lehrperson
+actor "Studierende(r)" as Studierende
+actor "Sekretariat" as Sekretariat
+actor "Anmeldedienst des\nRechenzentrums" as Anmeldedienst
+
+rectangle "Terminplaner" {
+  usecase "Sprechstunde anlegen\n(Datum, Beginn, Ende, Ort;\nZeitfenster zu 15 Minuten)" as SprechstundeAnlegen
+  usecase "Sprechstunde absagen" as SprechstundeAbsagen
+  usecase "Zeitfenster buchen" as ZeitfensterBuchen
+  usecase "Auf Warteliste setzen" as AufWartelisteSetzen
+  usecase "Buchung stornieren" as BuchungStornieren
+  usecase "Buchung als iCal-Datei\nherunterladen" as ICalHerunterladen
+  usecase "Mit Hochschulkonto\nanmelden" as Anmelden
+  usecase "Anmeldung prüfen" as AnmeldungPruefen
+  usecase "Gebuchte Personen\nbenachrichtigen" as GebuchteBenachrichtigen
+  usecase "Lehrperson\nbenachrichtigen" as LehrpersonBenachrichtigen
+}
+
+Lehrperson --> SprechstundeAnlegen
+Lehrperson --> SprechstundeAbsagen
+Sekretariat --> SprechstundeAnlegen : für betreute Lehrpersonen
+Studierende --> ZeitfensterBuchen
+Studierende --> BuchungStornieren
+Studierende --> ICalHerunterladen
+
+SprechstundeAnlegen ..> Anmelden : <<include>>
+SprechstundeAbsagen ..> Anmelden : <<include>>
+ZeitfensterBuchen ..> Anmelden : <<include>>
+BuchungStornieren ..> Anmelden : <<include>>
+Anmelden ..> AnmeldungPruefen : <<include>>
+AnmeldungPruefen -- Anmeldedienst
+
+ZeitfensterBuchen ..> AufWartelisteSetzen : <<extend>>\n(ausgebucht)
+SprechstundeAbsagen ..> GebuchteBenachrichtigen : <<include>>
+BuchungStornieren ..> LehrpersonBenachrichtigen : <<include>>
+
+GebuchteBenachrichtigen --> Studierende
+LehrpersonBenachrichtigen --> Lehrperson
+@enduml
