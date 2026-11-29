@@ -25,9 +25,7 @@ in meinem diagramm hab ich 'wählt aus + anliegen' zum zeitfenster in einem gesc
 jede verzweigung wird zusammengeführt, der Rückweg „ist inzwischen vergeben“ führt an die richtige Stelle, zugleich ist als gabelung mit verzweigung gekennzeichnet
 
 **Die Änderung um die Warteliste:** …
-
-<!-- Schritt 7: Hat der Agent nur ergänzt, was verlangt war? Ist die neue
-     Verzweigung richtig eingefügt? -->
+der agent hat nur das getan was der auftrag verlangte. Der Weg über die Warteliste endet in einen endknoten. Die Verzweigung ist falsch, aktuell würde sobald es mindestens 1 freien fenster gibt die ausführung von zeitfenster wählen und anliegen eintragen starten und sobald das zeitfenster nicht mehr frei ist würde man wieder zurückgehen und ein zeitfenster auswählen, aber da es keinen nächsten zeitfenster gibt zum auswählen hat man ein problem und kann nicht zur warteliste.
 
 ## Aufgabe 3 — Klassendiagramm
 

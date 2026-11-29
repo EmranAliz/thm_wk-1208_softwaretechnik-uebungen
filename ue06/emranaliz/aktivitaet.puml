@@ -11,6 +11,18 @@ endif
 
 |Terminplaner|
 :Freie Zeitfenster anzeigen;
+if (Kein Zeitfenster mehr frei?) then (ja)
+  :Warteliste anbieten;
+  |Studentin|
+  if (Warteliste annehmen?) then (ja)
+    |Terminplaner|
+    :Studentin auf die Warteliste setzen;
+    stop
+  else (nein)
+    stop
+  endif
+else (nein)
+endif
 
 repeat
   |Studentin|
