@@ -59,12 +59,19 @@ es ist alles gleich geblieben, die falsche multiplizität bei sekreteriat zu leh
 
 | Element | Use-Case | Aktivität | Klassen | Zustand |
 |---|---|---|---|---|
-| … | … | … | … | …|
+| Studierende | Studierende | Studierende | Studierende | - |
+| lehrende | Akteur | lehrende | lehrende | - |
+| Terminplaner | oberzustand (Terminplaner) | - | Terminplaner | - |
+| sprechstunde (auswählen/buchen) | use case | - | buchung | frei,wählbar und gebucht und gesperrt |
+| sekreteriat | Akteur | - | sekreteriat | - |
+| Zeitfenster | buche Zeitfenster | aktion | Zeitfenster | frei/gebucht/gesperrt/wahrgenommen/verfallen |
 
 ### Wo passt es nicht zusammen?
 
-- …
+- in aufgabe 1 hieß es buche zeitfenster als use case une in aufgabe 2 heißt es wählt sprachhstunde
+- sprechstunden werden von aufgabe 3 zu aufgabe 4 in 3 verschiedene aufgeteilt: frei/gesperrt/gebucht
+- in der ersten aufgabe gibt es keine unterteilung frei/gesperrt/gebucht
 
 ### Aus „Zeitfenster“ wird „Termin“
 
-**Stellen:** … in … Dateien
+**Stellen:** 27 in 5 Dateien
