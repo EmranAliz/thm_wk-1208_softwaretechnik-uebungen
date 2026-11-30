@@ -1,10 +1,5 @@
 # Von Hand und mit dem Agenten — Terminplaner für die THM
 
-<!-- Aufgaben 1 bis 4 des Übungsblatts und „Vor der nächsten Vorlesung“.
-     Ersetzen Sie jedes „…“ durch Ihre Angabe und fügen Sie so viele
-     Zeilen hinzu, wie Sie benötigen. Löschen Sie die Kommentare, sobald
-     Sie fertig sind. -->
-
 ## Aufgabe 1 — Use-Case-Diagramm
 **Erfundenes und Fehlendes:**
 Alle Akteure und use cases sind enthalten. Bei mir hat der use-case gebuchte
@@ -49,25 +44,22 @@ es ist alles gleich geblieben, die falsche multiplizität bei sekreteriat zu leh
 
 ## Aufgabe 4 — Zustandsdiagramm
 
-<!-- Schritt 5: jede Abweichung, welche der Agent gemeldet hat, mit Ihrem
-     Urteil (berechtigt / nicht berechtigt) und einem Satz Begründung. -->
-
 | Abweichung laut Agent | Urteil | Begründung |
 |---|---|---|
-| … | … | … |
+| oberzustand heißt sprechstunde, oberzustand soll drei zustände des zeitfensters zusammenfassen und deshalb ist sprechstunde hier fälschlich als zustand des zeitfensters | berechtigt | ich nenne es um zu zustande des zeitfensters damit der oberzustand zu den unteren zuständen passt |
+| freiwählbar --> gebucht : gebucht, hinter dem doppelpunkt steht das ereignis des übergangs, nicht der Name des zielzustands | nicht berechtigt | bei mir heißt es absichtlich gleich und ich habe nicht den zielzustand nach dem : geschrieben |
+| sprechstunde --> abgesagt : abgesagt, das ereignis ist absagen, abgesagt ist der folgezustand | berechtigt | ich habe es umgeändert zu absagen damit es weniger konflikte gibt |
+| verfällt und wahrgenommen werden in den Block state Sprechstunde { … } hineingezogen und damit als Unterzustände des Oberzustands gezeichnet (beim Rendern liegen beide innerhalb der Cluster-Grenze). Beschreibung 4: „Solange ein Zeitfenster angeboten wird, d.h. frei, gebucht oder gesperrt ist …“ — der Oberzustand umfasst genau diese drei — und: „Abgesagte, wahrgenommene und verfallene Zeitfenster ändern sich nicht mehr.“ UML-Regel (auch im Übungsblatt ausdrücklich genannt): Ein Übergang vom zusammengesetzten Zustand gilt aus jedem seiner Unterzustände. Der Absage-Übergang aus Zeile 14 würde damit auch aus verfällt und wahrgenommen ausgelöst. | berechtigt | wenn man es nicht ändert müsste verfällt und wahrgenommen auch zu abgesagt führen |
+| Zustandsname freiwählbar statt frei. Beschreibung 4: „Ein Zeitfenster ist nach dem Anlegen frei“, „ist es wieder frei“, „ein freies oder gesperrtes verfällt“. | unberechtigt | der zustand ist freiwählbar deshalb hab ich ihn so genannt. |
+| Zustandsname frei_gesperrt statt gesperrt.Beschreibung 4: „d.h. frei, gebucht oder gesperrt“, „Lehrende können ein freies Zeitfenster sperren und wieder freigeben“, „ein freies oder gesperrtes verfällt“. | berechtigt | die erklärung des agenten genügt |
 
 ## Ein System, vier Sichten
-
-<!-- Vor der nächsten Vorlesung. -->
 
 ### Was kommt mehrfach vor?
 
 | Element | Use-Case | Aktivität | Klassen | Zustand |
 |---|---|---|---|---|
-| … | … | … | … | … |
-
-<!-- Je Zelle: unter welchem Namen und in welcher Form das Element dort
-     vorkommt (Akteur, Use-Case, Aktion, Klasse, Zustand …), oder „—“. -->
+| … | … | … | … | …|
 
 ### Wo passt es nicht zusammen?
 
