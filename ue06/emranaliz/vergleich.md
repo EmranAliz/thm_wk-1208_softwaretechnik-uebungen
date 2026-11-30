@@ -29,25 +29,23 @@ der agent hat nur das getan was der auftrag verlangte. Der Weg über die Warteli
 
 ## Aufgabe 3 — Klassendiagramm
 
-<!-- Schritte 4 und 7: Zahl der Verstöße je Art, ohne und mit Ihren
-     Regeln. -->
-
 | Verstoß | ohne Regeln | mit Regeln |
 |---|---|---|
-| künstliche Schlüssel | … | … |
-| technische statt fachlicher Datentypen | … | … |
-| Erfundenes (Attribute, Klassen, Operationen) | … | … |
-| fehlende oder abweichende Multiplizitäten | … | … |
-| Assoziation statt Komposition | … | … |
+| künstliche Schlüssel | 0 | 0 |
+| technische statt fachlicher Datentypen | 0 | 0 |
+| Erfundenes (Attribute, Klassen, Operationen) | 0 | 0 |
+| fehlende oder abweichende Multiplizitäten | 1 | 1 |
+| Assoziation statt Komposition | 0 | 0 |
 
-**Was die Regeln behoben haben und was nicht:** …
+**Was die Regeln behoben haben und was nicht:** 
+es ist alles gleich geblieben, die falsche multiplizität bei sekreteriat zu lehrperson von 1..* ist gleichgeblieben, obwohl der text aussagt dass das sekreteriat mehrere lehrpersonen betreut, weshalb 2..* richtig sein sollte weil man mindestens 2 hat was mehrere ist und 1 ist nicht mehrere sondern nur einzahl. der Agent hat alle regeln befolgt und den genannten fehler nicht behoben. 
 
 ### Meine Regeln für Datenmodelle
-
-<!-- Schritt 5: knapp und eindeutig, als Liste. Der Agent liest diesen
-     Abschnitt in Schritt 6. -->
-
-- …
+- suche zuerst die abstrakte klasse dann alle klassen und zeichne sie auf mit all ihren attributen und operationen
+- erstelle die Generalisierung
+- erstelle assoziationen, gerichtete assoziationen und kompositionen zwischen den klassen
+- erweitere die assoziaitionen um einen name und deren multiplizität
+- beschreibe falls vorhanden die assoziationsenden
 
 ## Aufgabe 4 — Zustandsdiagramm
 
