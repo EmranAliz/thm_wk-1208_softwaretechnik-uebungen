@@ -12,14 +12,14 @@ der extend zu warteliste ist bei mir ebenfalls vorhanden. ansonsten hab ich den 
 ist ein Akteur
 
 
-**Meine Korrektur in `usecase.puml`:** …
+**Meine Korrektur in `usecase.puml`:** 
 ich habe eine gerichteten assoziation von den jeweiligen benachrichtigungen zu den akteuren gemacht, damit man erkennt das die benachrichtigung an einen akteur geht und nicht in beide richtungen. Man erkennt auch, dass die person gemeint ist in der benachrichtigung. außerdem habe ich geändert, dass die gerichtete assoziation von anmeldung prüfen zum anmeldedienst jetzt eine binäre assoziation ist, weil der anmeldedienst beim fall der falschen anmeldung auch eine nachricht zurück senden soll, dass die anmeldung schiefgelaufen ist. 
 
 ## Aufgabe 2 — Aktivitätsdiagramm
 in meinem diagramm hab ich 'wählt aus + anliegen' zum zeitfenster in einem geschrieben, während der Agent beide einzeln macht. die bestätigung mit ical datei ist ebenfalls beim agenten im Terminplaner und nicht bei dem Studenten wie bei mir eingetragen. 
 jede verzweigung wird zusammengeführt, der Rückweg „ist inzwischen vergeben“ führt an die richtige Stelle, zugleich ist als gabelung mit verzweigung gekennzeichnet
 
-**Die Änderung um die Warteliste:** …
+**Die Änderung um die Warteliste:** 
 der agent hat nur das getan was der auftrag verlangte. Der Weg über die Warteliste endet in einen endknoten. Die Verzweigung ist falsch, aktuell würde sobald es mindestens 1 freien fenster gibt die ausführung von zeitfenster wählen und anliegen eintragen starten und sobald das zeitfenster nicht mehr frei ist würde man wieder zurückgehen und ein zeitfenster auswählen, aber da es keinen nächsten zeitfenster gibt zum auswählen hat man ein problem und kann nicht zur warteliste.
 
 ## Aufgabe 3 — Klassendiagramm
@@ -74,4 +74,4 @@ es ist alles gleich geblieben, die falsche multiplizität bei sekreteriat zu leh
 
 ### Aus „Zeitfenster“ wird „Termin“
 
-**Stellen:** 27 in 5 Dateien
+**Stellen:** 44 in 6 Dateien
